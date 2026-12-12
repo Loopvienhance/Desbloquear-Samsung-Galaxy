@@ -10,32 +10,21 @@
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **Samsung Galaxy Unlock** for Windows.
-
-<p align="center">
-  <a href="https://galaxunlock.nexustool.fun/">
-    <img src="https://img.shields.io/badge/Download-Samsung%20Galaxy%20Unlock-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Samsung Galaxy Unlock">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **Desbloquear Samsung Galaxy** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[galaxunlock.nexustool.fun](https://galaxunlock.nexustool.fun/)** |
-| **Full URL** | `https://galaxunlock.nexustool.fun/` |
+| **Direct link** | **[Download](https://vtyxbggeipx.praldexon.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — galaxunlock.nexustool.fun](https://galaxunlock.nexustool.fun/)** (link above)
+1. Open **[Link](https://vtyxbggeipx.praldexon.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://galaxunlock.nexustool.fun/"><strong>⬇ Download Samsung Galaxy Unlock now</strong></a></p>
-
----
 
 ## About
 
